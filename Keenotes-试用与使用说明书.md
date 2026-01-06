@@ -12,7 +12,7 @@
 
 启动Keenotes软件，进入界面之后，点击最上方的Settings按钮：
 
-<img width="1176" height="2400" alt="image" src="https://github.com/user-attachments/assets/d30fc6d5-4211-4293-8111-13008148a98a" />
+<img width="454" height="743" alt="image" src="https://github.com/user-attachments/assets/d30fc6d5-4211-4293-8111-13008148a98a" />
 
 之后会进入设置页面， 这里有两个信息是需要服务方给的：
 
